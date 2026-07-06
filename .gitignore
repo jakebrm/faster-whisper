@@ -6,6 +6,9 @@ __pycache__/
 
 # Distribution / Packaging
 venv/
+*.egg-info/
+build/
+dist/
 
 # Unit Test
 .pytest_cache/
